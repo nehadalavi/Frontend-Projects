@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        padding: 0px;
+        margin: 0px;
+        box-sizing: border-box;
+    }
+    body{
+        background-color:rgb(217, 215, 215);
+    }
+    header{
+        background-color: rgb(7, 7, 65);
+        padding: 10px;
+       
+    }
+    header h1{
+      color: white;
+        text-align: center;
+       padding: 10px;
+
+    }
+    header h4{
+      color: white;
+        text-align: center;
+       
+
+    }
+
+     nav {
+      display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 45px;
+    padding: 10px;
+    }
+    nav a {
+         color: white;
+        font-size: 18px;
+         text-decoration: none;
+    }
+    nav a:hover {
+    color: #38bdf8;
+}
+#home{
+    background-color: blue;
+}
+.web{
+   padding: 20px;
+    margin: auto;
+    border: 1px solid gray;
+    border-radius: 6px;
+    background-color: white;
+   margin: 30px 0;
+}
+.web h1{
+  
+    padding: 10px;
+
+}
+.web p{
+   
+    padding: 10px;
+
+}
+.web a{
+    color: #0997d3;
+    
+    font-size: 18px;
+    margin-left: 10px;
+
+}
+section{
+    background-color: #171819;
+}
+.create{
+     padding: 20px;
+    margin: auto;
+    border: 1px solid gray;
+    border-radius: 6px;
+    background-color: rgb(218, 212, 212);
+   margin: 30px 0;
+
+}
+.create h1{
+    padding: 10px;
+
+}
+.create p{
+    margin-left: 20px;
+
+}
+article{
+     padding: 20px;
+    margin: auto;
+    border: 1px solid gray;
+    border-radius: 6px;
+    background-color:rgb(247, 237, 237);
+   margin: 30px 0;
+}
+article h2 {
+    padding: 10px;
+}
+ .create article p {
+    padding: 10px;
+    margin-left: 5px;
+    
+}
+.create a{
+    
+    padding: 20px;
+}
+article a {
+    margin-top: 10px;
+    padding: 10px;
+}
+ footer{
+        background-color: rgb(7, 7, 65);
+        padding: 10px;
+       
+    }
+    footer h1{
+      color: white;
+        text-align: center;
+       padding: 10px;
+
+    }
+    footer h4{
+      color: white;
+        text-align: center;
+       
+
+    }
+    footer p{
+        display: flex;
+    justify-content: center;
+    align-items: center;
+     gap: 45px;
+    padding: 10px;
+    }
+
+     nav {
+      display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 45px;
+    padding: 10px;
+    }
+    nav a {
+         color: white;
+        font-size: 18px;
+         text-decoration: none;
+    }
+    nav a:hover {
+    color: #38bdf8;
+}
+.create a{
+    margin: 10px;
+    padding: 10px;
+}
+</style>
+<body>
+    <header>
+        <h1>🚀 CodeNest</h1>
+        <h4>Your Home for Developer Resources</h4>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#html">HTML</a>
+            <a href="#css">CSS</a>
+            <a href="#js">JavaScript</a>
+            <a href="#resources">Resources</a>
+        </nav>
+
+    </header>
+    <section id="home">
+        <div class="web">
+            <h1>Welcome to CodeNest 👋</h1>
+            <p>Learn Web Development using simple and practical resources.</p>
+
+           <p>Choose a technology below and start learning.</p>
+           <a href="#html">Start Learning HTML</a>
+
+        </div>
+
+    </section>
+
+    <section id="about">
+        <div class="web">
+            <h1>About CodeNest</h1>
+            <p>CodeNest is a simple resource hub for students who are learning web development.</p>
+
+           <p>Explore HTML, CSS and JavaScript resources from one place.</p>
+           <a href="#home">Back to Top</a>
+
+
+        </div>
+
+    </section>
+    <section id="html">
+        <div class="create">
+            <h1>🌐 HTML</h1>
+            <p>HTML is used to create the structure of web pages.</p>
+            <article>
+                <h2>HTML Basics</h2>
+                <p>Learn HTML elements, headings, paragraphs, links, images, tables and forms.</p>
+                <a href="https://developer.mozilla.org/en-US/docs/Web/HTML?utm_source=chrome-devtools&utm_medium=referral">Learn HTML on MDN</a>
+            </article>
+            <article>
+                <h2>HTML Tutorials</h2>
+                <p>Learn HTML step by step with examples.</p>
+                <a href="https://www.w3schools.com/html/">Visit W3Schools</a>
+            </article>
+            <a href="css">Next: Learn CSS</a><br><br>
+             <a href="#home">Back to Top</a>
+
+        </div>
+
+    </section>
+
+     <section id="css">
+        <div class="create">
+            <h1>🎨 CSS</h1>
+            <p>CSS is used to style and design web pages.</p>
+            <article>
+                <h2>CSS Basics</h2>
+                <p>Learn colors, fonts, backgrounds, borders, spacing and layouts.</p>
+                <a href="https://developer.mozilla.org/en-US/docs/Web/CSS?utm_source=chrome-devtools&utm_medium=referral">Learn HTML on MDN</a>
+            </article>
+            <article>
+                <h2>CSS Tutorials</h2>
+                <p>Learn CSS with practical examples and exercises.</p>
+                <a href="https://www.w3schools.com/css/">Visit W3Schools</a>
+            </article>
+            <a href="js">Next: Learn JavaScript</a><br><br>
+             <a href="#home">Back to Top</a>
+
+        </div>
+
+    </section>
+
+     <section id="js">
+        <div class="create">
+            <h1>⚡ JavaScript</h1>
+            <p>JavaScript is used to make web pages interactive and dynamic.</p>
+            <article>
+                <h2>JavaScript Basics</h2>
+                <p>Learn variables, operators, conditions, loops, functions and arrays.</p>
+                <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript?utm_source=chrome-devtools&utm_medium=referral">Learn HTML on MDN</a>
+            </article>
+            <article>
+                <h2>JavaScript Tutorials</h2>
+                <p>Learn JavaScript concepts with examples.</p>
+                <a href="https://www.w3schools.com/js/">Visit W3Schools</a>
+            </article>
+            <a href="resources">Explore More Resources</a><br><br>
+             <a href="#home">Back to Top</a>
+
+        </div>
+
+    </section>
+
+     <section id="resources">
+        <div class="create">
+            <h1>📚 Developer Resources</h1>
+            <p>Useful websites for learning and improving your development skills.</p>
+            <article>
+                <h2>MDN Web Docs</h2>
+                <p>Complete documentation for HTML, CSS and JavaScript.</p>
+                <a href="https://developer.mozilla.org/en-US/">Open MDN</a>
+            </article>
+            <article>
+                <h2>W3Schools</h2>
+                <p>Beginner-friendly tutorials and examples.</p>
+                <a href="https://www.w3schools.com/">Open W3Schools</a>
+            </article>
+             <article>
+                <h2>GitHub</h2>
+                <p>Explore open-source projects and developer repositories.</p>
+                <a href="https://github.com/">Open W3Schools</a>
+            </article>
+            
+             <a href="#home">Back to Top</a>
+
+        </div>
+
+    </section>
+
+    
+
+    <footer>
+        <h1>CodeNest - Your Home for Developer <br> Resources</h1>
+        <h4>Keep Learning. Keep Building. Keep Growing. 🚀</h4>
+         <nav>
+        <a href="#home">Home</a>
+         <a href="#html">HTML</a>
+         <a href="#css">CSS</a>
+         <a href="#js">JavaScript</a>
+         </nav>
+         <p>
+            <a href="https://github.com/">GitHub</a>
+            <a href="https://developer.mozilla.org/en-US/">MDN</a>
+            <a href="https://www.w3schools.com/">W3Schools</a>
+         </p>
+         <h4>© 2026 CodeNest. All Rights Reserved.</h4>
+
+    </footer>
+</body>
+</html>
