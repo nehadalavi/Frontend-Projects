@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        margin: 0px;
+        padding: 0px;
+        box-sizing: border-box;
+        body{
+            background: #e6f0ff;
+        }
+    }
+     .container{
+        margin: auto;
+        padding: 25px;
+        width: 450px;
+        background-color: white;
+        border-radius: 10px;
+        box-shadow: 0px 0px 10px gray;
+    }
+    h1{
+        color: rgb(16, 16, 176);
+        text-align: center;
+        padding: 10px;
+
+    }
+    h3{
+        text-align: center;
+        padding: 10px;
+        color: gray;
+    }
+     p{
+    font-weight: bold;
+   font-size: 15px;
+   margin-top: 15px;
+   margin-bottom: 6px;
+    }
+    input{
+        width: 100%;
+        padding: 10px;
+        border-radius: 8px;
+        font-size: 15px;
+        border: 1px solid gray;
+
+
+    }
+    button{
+        margin-top: 25px;
+        width: 100%;
+        padding: 15px;
+        border-radius: 8px;
+        border: none;
+        background-color: rgb(84, 84, 244);
+
+    }
+
+
+    
+
+
+
+</style>
+<body>
+    <div class="container">
+        <h1>TECHSTORE</h1>
+        <h3>Vendor Registration Portal</h3>
+        <form >
+            <p>Vendor Name</p>
+        <input type="text" placeholder="Enter Vendor Name">
+        <p>Password</p>
+        <input type="Password" placeholder="Enter Password">
+        <p>Business Email</p>
+        <input type="email" placeholder="Enter Business Email">
+        <p>Company Website</p>
+        <input type="url" placeholder="https://example.com">
+        <p>Search Products</p>
+        <input type="text" list ="topics" placeholder="Search Products">
+        <datalist id="topics">
+            <option >Mobiles</option>
+            <option >Laptop</option>
+            <option >Headphones</option>
+            <option >Gaming</option>
+            <option >Accesories</option>
+        </datalist>
+
+        <p>Quantity</p>
+        <input type="text">
+        <p>Vendor ID</p>
+        <input type="text" name="vendorid" value="TV1024" readonly >
+         <p>GST Number</p>
+        <input type="text" disabled value="29ABCDE1234F1Z5">
+        <button>Registor Vendor</button>
+
+    </form>
+</div>
+</body>
+</html>
